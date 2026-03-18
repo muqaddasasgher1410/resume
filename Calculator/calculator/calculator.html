@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     
+   <!-- Screen -->
+   <div id="container">
+      <input type="text" id="display">
+      <div class="calculator">
+         <!-- R1-->
+         <div onclick="clearDisplay()" class="cell">C</div>
+         <div onclick="appendToDisplay('+/-')" class="cell">+/-</div>
+         <div onclick="appendToDisplay('%')" class="cell">%</div>
+         <div onclick="appendToDisplay('/')" class="cell" id="bold">/</div>
+
+         <!-- R2 -->
+         <div onclick="appendToDisplay('7')" class="cell">7</div>
+         <div onclick="appendToDisplay('8')" class="cell">8</div>
+         <div onclick="appendToDisplay('9')" class="cell">9</div>
+         <div onclick="appendToDisplay('*')" class="cell" id="bold">*</div>
+
+         <!-- R3 -->
+         <div onclick="appendToDisplay('6')" class="cell">6</div>
+         <div onclick="appendToDisplay('5')" class="cell">5</div>
+         <div onclick="appendToDisplay('4')" class="cell">4</div>
+         <div onclick="appendToDisplay('+')" class="cell" id="bold">+</div>
+         <!-- R4 -->
+         <div onclick="appendToDisplay('3')" class="cell">3</div>
+         <div onclick="appendToDisplay('2')" class="cell">2</div>
+         <div onclick="appendToDisplay('1')" class="cell">1</div>
+         <div onclick="appendToDisplay('-')" class="cell" id="bold">-</div>
+         <!-- R5 -->
+         <div onclick="appendToDisplay('0')" class="cell zero" >0</div>
+         <div onclick="appendToDisplay('.')" class="cell">.</div>
+         <div onclick="equal()" class="cell" id="bold" >=</div>
+      </div>
+   </div>
+   <script src="Js.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(28, 28, 73);
+}
+.listcontainer {
+    width: 100%;
+    padding: 10px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #a54c7d, #5e85b3);
+}
+.todolist {
+    width: 100%;
+    max-width: 540px;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    background: #fff;
+    border-radius: 10px;
+    height: 450px;
+    overflow-y: auto;
+}
+.todolist h2 {
+    color: #63166d;
+    font-size: 30px;
+    font-family: cursive;
+    text-align: center;
+}
+.placeholder {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+    background: #d5eeee;
+    margin-top: 10px;
+}
+.placeholder:hover {
+    background: #b7f5f5;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    background: transparent;
+    font-size: 16px;
+}
+button {
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    background-color: rgb(240, 192, 174);  
+}
+button:hover {
+    background-color: lightgray;
+}
+.placeholder button{
+     border: 0;
+    outline: 0;
+    cursor: pointer;
+    border-radius: 30px;
+    font-size: 16px;
+    background-color: rgb(240, 192, 174);
+    width: 100px;
+    
+    
+}
+ul li {
+    list-style-type: none;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 10px 5px 10px 20px;
+    margin-bottom: 8px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+.taskitem {
+    flex: 1;
+}
+.editBtn,
+.DelBtn {
+    margin-left: 10px;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
